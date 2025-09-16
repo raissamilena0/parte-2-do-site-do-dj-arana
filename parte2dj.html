@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+         margin: 0;
+            display:flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 75vh;   
+        }
+        .caracteristicas{
+            background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20231227/pngtree-vibrant-violet-birthday-party-background-with-blurry-tinsel-artistic-design-and-image_13897237.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            height: 250px; 
+            color: white; 
+            text-shadow: 1px 1px 3px white; ;
+        }
+        .principal{
+            color:black;
+            font-size:35px ;
+        }
+        .subtitulo{
+            color:black;
+            font-size: 28px;
+        }
+        thead{
+            background-color:rgb(168, 165, 165);
+        }
+        .h{
+            display: flex;
+            justify-content:center;
+            align-items: center;
+            
+        }
+        table{
+            width: 50%;
+            height: 45px;
+            margin-top: 60px;
+            
+        }
+        
+        tr,td,th{
+            border: 2px solid black;
+            text-align: center;
+        }
+        tr:hover{
+            color:black
+        }
+        th{
+            color:black;
+        }
+        
+    </style>
+    <title>vidaa</title>
+</head>
+<body>
+    <div class="caracteristicas">
+        <h1 class="principal">DJ Arana</h1>
+        <h1 class="subtitulo">Trajetoria da sua vida</h1>
+    </div>
+    <div class="h">
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Guilherme Dos Santos Galdino</th>
+                
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                   <td> • Nascido em :07/10/2005</td>
+                   
+                </tr>
+                <tr>
+                    <td>• Nascido em itaquaquecetuba-SP</td>
+                </tr>
+                <tr>
+                    <td>• Seu nome artistico é uma homenagem ao lateral Guilherme Arana,ex jogador do Corinthians</td>
+                </tr>
+                <tr>
+                    <td>• Produtor e DJ</td>
+                </tr>
+                <tr>
+                    <td> • DJ Arana iniciou a sua carreira produzindo musicas pelo celular em 2016</td>
+                </tr>
+                <tr>
+                    <td>
+                         • Em 2023 lançou a musica "montagem anos 2000" passando de 30 milhoes de visualizações no spotify</td>
+                   
+                </tr>
+                <tr>
+                     <td>• Início na música	Com o celular e tutoriais do YouTube desde os 15 anos.</td>
+                    
+                   
+                </tr>
+                <tr>
+                   <td> • Estilo musical	Funk bruxaria e mandelão — atmosferas sombrias, batidas pesadas.</td>
+                </tr>
+                <tr>
+                     <td>• Hits notáveis	"Montagem Anos 2000", "Aquela Mina de Vermelho".</td>
+
+                </tr>
+                <tr>
+                    <td>  •  Ele ta tentou seguir carreira como jogador de futebol, gamer e dançarino</td>
+                </tr>
+                <tr>
+                    <td>  •    4.845.316 de ouvintes mensais atualmente</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+</a>
+<input id="musica"/>
+ <ul id="lista">
+    
+ </ul>
+    <button onclick="adicionaritens()">Adicionar musica</button>
+    <script>
+function adicionaritens() {
+    let musica = document.getElementById("musica");
+
+    if (musica.value !== "") {
+        let li = document.createElement("li");
+        li.textContent = musica.value;
+
+        let lista = document.getElementById("lista");
+        lista.appendChild(li);
+        musica.value = "";
+    } else {
+        alert("Digite o nome da música antes de adicionar!");
+    }
+}
+</script>
+
+
+</body>
+</html>
